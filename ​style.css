@@ -1,0 +1,232 @@
+body {
+    background-color: #f0f2f5;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    /* Mana bu qatorlar muammoni hal qiladi: */
+    display: block; /* Flex-ni o'chirib, oddiy tartibga o'tamiz */
+    overflow-y: auto; /* Pastga tushish imkonini beradi */
+    height: auto;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto; /* Saytni o'rtaga tekislaydi */
+    text-align: center;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 { color: #bc002d; }
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-top: 5px solid #bc002d;
+}
+
+button {
+    background-color: #bc002d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+body {
+    background-color: #f0f2f5;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid !important; /* Grid tizimini majburan yoqish */
+    grid-template-columns: repeat(5, 1fr) !important; /* Har doim 5 ta ustun */
+    gap: 10px;
+    width: 100%;
+    max-width: 400px; /* Telefon ekraniga moslash */
+    margin: 0 auto;
+}
+
+.item {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    min-width: 50px; /* Kataklar qisqarib ketmasligi uchun */
+}
+
+.alphabet-section {
+    width: 100%;
+    clear: both; /* Elementlar bir-biriga yopishib qolmasligi uchun */
+}
+
+
+.item {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+
+.item {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.item span {
+    font-size: 20px;
+    font-weight: bold;
+    color: #bc002d;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px; /* Orasidagi masofani biroz kamaytirdik */
+    max-width: 100%; /* Ekran bo'ylab yoyilishi uchun */
+    margin-top: 20px;
+}
+
+.item {
+    padding: 8px; /* Ichki bo'shliqni ham biroz kamaytirdik */
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.menu button {
+    padding: 10px 25px;
+    border: 2px solid #bc002d;
+    background: white;
+    color: #bc002d;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu button.active-tab {
+    background: #bc002d;
+    color: white;
+}
+/* Menyu tugmasi stili */
+.menu-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #c62828;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+/* Yon menyu stili */
+.side-menu {
+    height: 100%;
+    width: 0; /* Boshida yopiq bo'ladi */
+    position: fixed;
+    z-index: 2000;
+    top: 0;
+    right: 0;
+    background-color: #ffffff;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.1);
+}
+
+.menu-content h3 {
+    padding: 10px 32px;
+    color: #c62828;
+}
+
+.side-menu a {
+    padding: 15px 32px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #333;
+    display: block;
+    transition: 0.3s;
+}
+
+.side-menu a:hover {
+    background-color: #f8f8f8;
+    color: #c62828;
+}
+
+.side-menu .close-btn {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-size: 36px;
+}
+body {
+    /* Yaponiya manzarasi rasmi */
+    background: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), 
+                url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+}
+footer {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 5px 10px;
+    border-radius: 5px;
+    backdrop-filter: blur(2px);
+    pointer-events: none; /* Tugmalarga xalaqit bermasligi uchun */
+}
+.item:hover {
+    background-color: rgba(198, 40, 40, 0.1); /* Och qizil fon */
+    transform: translateY(-3px); /* Biroz tepaga ko'tarilish */
+    transition: 0.2s;
+}
+
+.item:active {
+    transform: scale(0.95); /* Bosilganda kichrayish */
+}

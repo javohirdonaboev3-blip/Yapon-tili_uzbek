@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yapon Tili Dunyosi</title>
+    <link rel="stylesheet" href="style.css">
+</head><div class="menu-container">
+    <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<div id="side-menu" class="side-menu">
+    <a href="javascript:void(0)" class="close-btn" onclick="toggleMenu()">&times;</a>
+    <div class="menu-content">
+        <h3>Kategoriyalar</h3>
+        <a href="#" onclick="filterCategory('N5')">JLPT N5</a>
+        <a href="#" onclick="filterCategory('N4')">JLPT N4</a>
+        <a href="#" onclick="filterCategory('Kanji')">Kanji</a>
+        <a href="#" onclick="filterCategory('Grammar')">Grammatika</a>
+        <hr>
+        <a href="#">Sozlamalar</a>
+        <a href="#">Haqimizda</a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<body>
+    <div class="container">
+        <h1>Nihongo o manabimashou! 🇯🇵</h1>
+        <p>Yapon tilini noldan o'rganish platformasi</p>
+
+        <div class="card">
+            <h3>Bugungi so'z:</h3>
+            <h2 id="jp-word">Konnichiwa</h2>
+            <p id="uz-word">Salom / Hayrli kun</p>
+            <button onclick="changeWord()">Yangi so'z</button>
+        </div>
+
+        <div class="menu">
+            <button onclick="showTab('hiragana')" id="btn-h" class="active-tab">Hiragana</button>
+            <button onclick="showTab('katakana')" id="btn-k">Katakana</button>
+        </div>
+
+<section id="hiragana" class="tab-content">
+    <h2>Hiragana jadvali</h2>
+    <div class="grid">
+        <div class="item"><span>あ</span><br>a</div>
+        <div class="item"><span>い</span><br>i</div>
+        <div class="item"><span>う</span><br>u</div>
+        <div class="item"><span>え</span><br>e</div>
+        <div class="item"><span>お</span><br>o</div>
+
+        <div class="item"><span>か</span><br>ka</div>
+        <div class="item"><span>き</span><br>ki</div>
+        <div class="item"><span>く</span><br>ku</div>
+        <div class="item"><span>け</span><br>ke</div>
+        <div class="item"><span>こ</span><br>ko</div>
+
+        <div class="item"><span>さ</span><br>sa</div>
+        <div class="item"><span>し</span><br>shi</div>
+        <div class="item"><span>す</span><br>su</div>
+        <div class="item"><span>せ</span><br>se</div>
+        <div class="item"><span>そ</span><br>so</div>
+
+        <div class="item"><span>た</span><br>ta</div>
+        <div class="item"><span>ち</span><br>chi</div>
+        <div class="item"><span>つ</span><br>tsu</div>
+        <div class="item"><span>て</span><br>te</div>
+        <div class="item"><span>と</span><br>to</div>
+
+        <div class="item"><span>な</span><br>na</div>
+        <div class="item"><span>に</span><br>ni</div>
+        <div class="item"><span>ぬ</span><br>nu</div>
+        <div class="item"><span>ね</span><br>ne</div>
+        <div class="item"><span>の</span><br>no</div>
+        
+        <div class="item"><span>は</span><br>ha</div>
+        <div class="item"><span>ひ</span><br>hi</div>
+        <div class="item"><span>ふ</span><br>fu</div>
+        <div class="item"><span>へ</span><br>he</div>
+        <div class="item"><span>ほ</span><br>ho</div>
+        <div class="item"><span> </span></div>
+<div class="item"><span> </span></div>
+<div class="item"><span>を</span><br>wo</div>
+<div class="item"><span>ん</span><br>n</div>
+    </div>
+</section>
+
+<
+
+        </div>
+ <section id="katakana" class="tab-content" style="display: none;">
+    <h2>Katakana jadvali</h2>
+    <div class="grid">
+        <div class="item"><span>ア</span><br>a</div>
+        <div class="item"><span>イ</span><br>i</div>
+        <div class="item"><span>ウ</span><br>u</div>
+        <div class="item"><span>エ</span><br>e</div>
+        <div class="item"><span>オ</span><br>o</div>
+
+        <div class="item"><span>カ</span><br>ka</div>
+        <div class="item"><span>キ</span><br>ki</div>
+        <div class="item"><span>ク</span><br>ku</div>
+        <div class="item"><span>ケ</span><br>ke</div>
+        <div class="item"><span>コ</span><br>ko</div>
+
+        <div class="item"><span>サ</span><br>sa</div>
+        <div class="item"><span>シ</span><br>shi</div>
+        <div class="item"><span>ス</span><br>su</div>
+        <div class="item"><span>セ</span><br>se</div>
+        <div class="item"><span>ソ</span><br>so</div>
+
+        <div class="item"><span>タ</span><br>ta</div>
+        <div class="item"><span>チ</span><br>chi</div>
+        <div class="item"><span>ツ</span><br>tsu</div>
+        <div class="item"><span>テ</span><br>te</div>
+        <div class="item"><span>ト</span><br>to</div>
+
+        <div class="item"><span>ナ</span><br>na</div>
+        <div class="item"><span>ニ</span><br>ni</div>
+        <div class="item"><span>ヌ</span><br>nu</div>
+        <div class="item"><span>ネ</span><br>ne</div>
+        <div class="item"><span>ノ</span><br>no</div>
+        
+        <div class="item"><span>ハ</span><br>ha</div>
+        <div class="item"><span>ヒ</span><br>hi</div>
+        <div class="item"><span>フ</span><br>fu</div>
+        <div class="item"><span>ヘ</span><br>he</div>
+        <div class="item"><span>ホ</span><br>ho</div>
+    </div>
+</section>
+
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body><footer style="position: fixed; bottom: 10px; right: 20px; font-size: 0.9rem; color: #555;">
+    Yaratuvchi: <strong>Donaboev Javohir</strong>
+</footer>
+
+</html>
+<link rel="stylesheet" href="style.css">
+<script>
+    /* script.js ichidagi hamma kodni shu yerga qo'ying */
+    function filterCategory(category) { ... }
+    /* va hokazo... */
+</script>
